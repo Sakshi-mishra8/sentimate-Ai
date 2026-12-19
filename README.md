@@ -1,6 +1,21 @@
 # Customer Sentiment AI
 
-A working customer-feedback tool. Real customers write feedback, the AI analyzes it, your team replies.
+# 📊 Customer Sentiment AI — Feedback Analytics & Forecasting Platform
+
+An end-to-end customer feedback analytics web app built with **Python, Flask, SQLite, and Machine Learning**. Businesses can collect live customer reviews via shareable links or **bulk `.csv` uploads** (up to 300 rows) to track sentiment trends, forecast volume, detect churn risk, and automate customer replies.
+
+## 🚀 Key Data Analytics & AI Features
+- **CSV Analytics Dashboard & Forecasting:** Analyzes bulk CSV feedback files to generate sentiment breakdowns, volume forecasts, and automated alerts.
+- **Unsupervised Complaint Clustering:** Uses **K-Means clustering** (`insights.py`) to group recurring customer issues into actionable complaint themes.
+- **Multi-Model Sentiment & Risk Scoring:** Combines **VADER, Naive Bayes (`ml_model.py`), and optional DistilBERT** to score sentiment, emotion, intent, churn risk, and P1/P2/P3 urgency.
+- **Multilingual & Hinglish Support:** Analyzes reviews and powers an interactive **Ask AI** assistant across English, Hindi, and Hinglish.
+
+## 🛠️ Tech Stack
+- **Backend & Database:** Python, Flask (`app.py`), SQLite (`database.py`)
+- **Data Science & ML:** Scikit-Learn (Naive Bayes, K-Means), VADER Sentiment, Pandas/CSV Processing
+- **Frontend:** HTML, CSS, JavaScript (`templates/`, `static/`)
+
+---
 
 ## Run (Windows)
 Open the project folder containing `app.py`. Click the File Explorer address bar, type `powershell`, and press Enter.
